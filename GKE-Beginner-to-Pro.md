@@ -1,14 +1,14 @@
-1. Intro to Containers 
-2. Intro to GKE
-   1. Anatomy of a GKE cluster
-   2. Pods
-   3. Replica set
-   4. Deployments
-   5. Services
-3. Deploying Applications
-   1. Pod reliability with health checks
-   2. Accessing External services
-   3. Volumes and Persistent Storage
-   4. Config Maps & Secrets
-   5. Deployment Patterns
-   6. Autoscaling
+1. [Intro to Containers]()
+2. [Intro to GKE](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md)
+   1. [Anatomy of a GKE cluster](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#anatomy-of-a-gke-cluster)
+   2. [Pods](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#pods)
+   3. [Replica set](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#replica-set)
+   4. [Deployments](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#deployments)
+   5. [Services](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#services)
+3. [Deploying Applications]()
+   1. [Pod reliability with health checks]()
+   2. [Accessing External services]()
+   3. [Volumes and Persistent Storage]()
+   4. [Config Maps & Secrets]()
+   5. [Deployment Patterns]()
+   6. [Autoscaling]()
