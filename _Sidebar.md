@@ -1,4 +1,4 @@
-#### GKE Beginner to Pro
-##### Intro to Containers
-##### Intro to GKE
-##### Deploying Applications
+GKE Beginner to Pro
+1. Intro to Containers
+2. Intro to GKE
+3. Deploying Applications
