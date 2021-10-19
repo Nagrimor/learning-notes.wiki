@@ -1,9 +1,9 @@
-1. [Pod reliability with health checks](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/3.0%20Deploying%20Applications.md#pod-reliability-with-health-checks)
-2. [Accessing External services](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/3.0%20Deploying%20Applications.md#accessing-external-services)
-3. [Volumes and Persistant Storage](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/3.0%20Deploying%20Applications.md#volumes-and-persistent-storage)
-4. [Config Maps & Secrets](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/3.0%20Deploying%20Applications.md#config-maps--secrets)
-5. [Deployment Patterns](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/3.0%20Deploying%20Applications.md#deployment-patterns)
-6. [Autoscaling](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/3.0%20Deploying%20Applications.md#autoscaling)
+1. [Pod reliability with health checks](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#pod-reliability-with-health-checks)
+2. [Accessing External services](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#accessing-external-services)
+3. [Volumes and Persistent Storage](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#volumes-and-persistent-storage)
+4. [Config Maps & Secrets](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#config-maps--secrets)
+5. [Deployment Patterns](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#deployment-patterns)
+6. [Autoscaling](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#autoscaling)
 
 ## **Pod reliability with health checks**
 
@@ -52,7 +52,7 @@
 * To ensure the health of a **Pod** we add a **Readiness check** to tell GKE that our **Pod** is ready to serve traffic **>>>** And we add **Liveness probe** that continually monitors the health of our **Pod** **>>>** If the **Liveness probe** fails the **Pod** is considered to be in a **Failed state** and GKE will try to replace it:<br>
 <img src="https://media.giphy.com/media/ZfImyvoLXiuglQFN1P/giphy.gif" width="500"/><br>
 
-## Accessing External services
+## Accessing External Services
 
 * Not everything in our application stack will live inside our GKE cluster
 * To access an external service we can use:
