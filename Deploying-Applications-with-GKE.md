@@ -1,5 +1,5 @@
 1. [Pod reliability with health checks](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#pod-reliability-with-health-checks)
-2. [Accessing External services](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#accessing-external-services)
+2. [Accessing External Services](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#accessing-external-services)
 3. [Volumes and Persistent Storage](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#volumes-and-persistent-storage)
 4. [Config Maps & Secrets](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#config-maps--secrets)
 5. [Deployment Patterns](https://github.com/Nagrimor/learning-notes/wiki/Deploying-Applications-with-GKE#deployment-patterns)
