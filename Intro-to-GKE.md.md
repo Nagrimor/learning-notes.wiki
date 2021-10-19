@@ -1,8 +1,8 @@
-1. [Anatomy of a GKE cluster](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#anatomy-of-a-gke-cluster)
-2. [Pods](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#pods)
-3. [Replica set](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#replica-set)
-4. [Deployments](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#deployments)
-5. [Services](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#services)
+1. [Anatomy of a GKE cluster](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#anatomy-of-a-gke-cluster)
+2. [Pods](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#pods)
+3. [Replica set](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#replica-set)
+4. [Deployments](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#deployments)
+5. [Services](https://github.com/Nagrimor/learning-notes/wiki/Intro-to-GKE.md#services)
 
 ## **Anatomy of a GKE cluster**
 * Like any  other  cluster - it's a collection of computers to perform a function
