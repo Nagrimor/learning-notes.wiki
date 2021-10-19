@@ -1,5 +1,3 @@
-# Intro to GKE <img src="https://static-00.iconduck.com/assets.00/google-gke-icon-512x457-q6s0e3iu.png" alt="gke logo" width="80"/>
-
 1. [Anatomy of a GKE cluster](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#anatomy-of-a-gke-cluster)
 2. [Pods](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#pods)
 3. [Replica set](https://github.com/Nagrimor/learning-notes/blob/main/GKE%20Beginner%20to%20Pro/2.0%20Intro%20to%20GKE.md#replica-set)
