@@ -76,7 +76,7 @@
    * Because they run in the same **Pod** as our application they can provide access by simply connecting to **localhost / 127.0.0.1**
    * This is most useful for **proxies** such as **MySQL Proxy** for **Cloud SQL**
 
-   ## Volumes and Persistent Storage
+## Volumes and Persistent Storage
 
 * Volumes
   * Container storage in itself is ephemeral. It goes away as soon as the container goes
@@ -105,7 +105,7 @@
    * Example for **consuming PersistentVolumeClaim** from our **Pods**<br><img src="https://i.imgur.com/0nzhRSV.png" width="500"/>
    * Example **StorageClass**:<br><img src="https://i.imgur.com/OELbsA9.png" width="500"/><br>
 
-   ## Config Maps & Secrets
+## Config Maps & Secrets
 
 * **Secrets**
    * Secrets are designed to store and obfuscate sensitive data (like use creds)
@@ -114,7 +114,7 @@
    * Secrets can be encrypted with Cloud KMS<br>
 
 
-  * **ConfigMaps**
+* **ConfigMaps**
    * They are used to decouple configuration from images
    * If you need to make small changes to a configuration - it is not really useful to keep putting up multiple images just for small changes - so we use a sperate object - ConfigMaps
    * We create them from files, directories or literal values
